@@ -1,5 +1,3 @@
-# Setting up a pipeline
-
 Congratulations on starting a new pipeline. This guide should take you through the process of structuring, importing modules, writing new ones, and integrating it all together.
 
 ## Nf-core Template
