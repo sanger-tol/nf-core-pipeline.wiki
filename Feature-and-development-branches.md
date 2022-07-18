@@ -22,7 +22,7 @@ When you [set up the pipeline](https://github.com/sanger-tol/nf-core-pipeline/wi
   ```
   * If you don't have GitHub `ssh` access enabled, try
   ```
-  git remote add origin https://github.com/sanger-tol/genomeassembly.git
+  git remote add origin https://github.com/sanger-tol/<pipeline_name>.git
   git branch -M main
   git push -u origin main
   git branch -M dev
