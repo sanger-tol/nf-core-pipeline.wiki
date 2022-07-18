@@ -1,4 +1,4 @@
-When you [set up the pipeline](https://github.com/sanger-tol/nf-core-pipeline/wiki/Setting-up-a-pipeline), it created a `main`, `dev` and `TEMPLATE` branch. Each branch has different purposes.
+When you [set up the pipeline](https://github.com/sanger-tol/nf-core-pipeline/wiki/Setting-up-a-pipeline), it created a `master`, `dev` and `TEMPLATE` branch. Each branch has different purposes.
 * `main` - hosting the stable release versions
 * `dev` – major features are merged here in preparation for a release
 * `TEMPLATE` - used to update the underlying nf-core template for pipelines
@@ -8,6 +8,30 @@ When you [set up the pipeline](https://github.com/sanger-tol/nf-core-pipeline/wi
     * these features are pre-agreed within the team
     * the same feature branch is rarely re-used
     * used to create merge requests for code review
+
+## Push to GitHub
+
+* Create an empty repository on `https://github.com/sanger-tol`
+  * Make sure the pipeline name is the same as used with `nf-core create`
+  * This repository must be completely empty - not even README or LICENSE
+* Go back to your `local` repository and push to the `remote` repository
+  * From inside the pipeline folder
+  ```
+  git remote add origin git@github.com:sanger-tol/<pipeline_name>.git
+  git push --all origin
+  ```
+  * If you don't have GitHub `ssh` access enabled, try
+  ```
+  git remote add origin https://github.com/sanger-tol/genomeassembly.git
+  git branch -M main
+  git push -u origin main
+  git branch -M dev
+  git push -u origin dev
+  ```
+  * Some Sanger farm/tol nodes do not have `https` access enabled, do this first before pushing your repository
+  ```
+  export https_proxy=http://wwwcache.sanger.ac.uk:3128/
+  ```
 
 ## Branch Protection
 
