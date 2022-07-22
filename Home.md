@@ -20,7 +20,7 @@ In this Wiki, the information is organised into 4 sections:
 ## Getting Help
 * [nf-core Slack](http://nfcore.slack.com/) for everything related to designing modules, pipelines, using their tools
 * [Nextflow Slack](http://nextflow.slack.com/) for general queries
-* If you don't get an answer on [nf-core](http://nfcore.slack.com/) or [Nextflow](http://nextflow.slack.com/) try Sanger-dedicated Seqera Slack channel, [ext-sanger-seqera](https://sanger-global.slack.com/archives/C03FBURL67J)
+* If you don't get an answer on [nf-core](http://nfcore.slack.com/) or [Nextflow](http://nextflow.slack.com/), try Sanger-dedicated Seqera Slack channel, [ext-sanger-seqera](https://sanger-global.slack.com/archives/C03FBURL67J)
 * [Bioconda Gitter](https://gitter.im/biocontainers/Lobby) - [Creating packages](https://bioconda.github.io/contributor/index.html)
 * [BioContainers Gitter](https://gitter.im/biocontainers/Lobby) - [Adding Docker image](https://github.com/sanger-tol/nf-core-modules/wiki/Adding-Docker-Image-to-BioContainers)
 * [Galaxy Singularity Gitter](https://gitter.im/galaxyproject/Lobby) - Automatically imports converted images from Biocontainers
