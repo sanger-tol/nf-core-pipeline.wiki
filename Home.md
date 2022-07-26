@@ -9,7 +9,7 @@ In this Wiki, the information is organised into 4 sections:
    * [Automated input and output](https://github.com/sanger-tol/nf-core-pipeline/wiki/4.-Setting-up-automated-input-and-output-for-Sanger-Tree-of-Life)
    * [Modules and Subworkflows](https://github.com/sanger-tol/nf-core-pipeline/wiki/5.-Modules-and-Subworkflows)
    * [Pipeline Configuration](https://github.com/sanger-tol/nf-core-pipeline/wiki/6.-Pipeline-Configuration)
-   * [Nextflow Schema](https://github.com/sanger-tol/nf-core-pipeline/wiki/6.-Pipeline-Configuration#nextflow-schema)
+   * [Nextflow Schema](https://github.com/sanger-tol/nf-core-pipeline/wiki/6.-Pipeline-Configuration#nextflow_schemajson)
    * [Testing](https://github.com/sanger-tol/nf-core-pipeline/wiki/3.-Test-dataset#run-tests)
 3. Documenting for users and developers
    * [Writing Documentation](https://github.com/sanger-tol/nf-core-pipeline/wiki/7.-Documentation)
