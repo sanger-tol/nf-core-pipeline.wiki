@@ -13,7 +13,7 @@ In this Wiki, the information is organised into 4 sections:
 3. Documenting for users and developers
    * [Writing Documentation](https://github.com/sanger-tol/nf-core-pipeline/wiki/8.-Documentation)
    * [Tracking Changes](https://github.com/sanger-tol/nf-core-pipeline/wiki/9.-Tracking-Changes)
-4. [Assets and Libraries]()
+4. [Assets and Libraries](https://github.com/sanger-tol/nf-core-pipeline/wiki/Assets-and-Libraries)
 
 ## Getting Help
 * [nf-core Slack](http://nfcore.slack.com/) for everything related to designing modules, pipelines, using their tools
