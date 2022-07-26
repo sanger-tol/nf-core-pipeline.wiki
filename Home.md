@@ -13,7 +13,6 @@ In this Wiki, the information is organised into 4 sections:
 3. Documenting for users and developers
    * [Writing Documentation](https://github.com/sanger-tol/nf-core-pipeline/wiki/7.-Documentation)
    * [Tracking Changes]()
-   * [Linting]()
 4. [Assets and Libraries]()
 
 ## Getting Help
