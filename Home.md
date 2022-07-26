@@ -28,4 +28,4 @@ In this Wiki, the information is organised into 4 sections:
 ## Additional Resources
 * [Nf-core developer docs](https://nf-co.re/docs/usage/introduction) - Look at the contributing section for further details on writing modules, pipelines and video tutorials
 * [Nextflow documents](https://www.nextflow.io/docs/latest) – Official documentation
-* [Nextflow training]()
+* [Nextflow training](https://github.com/sanger-tol/nf-core-pipeline/wiki/Nextflow-Training)
