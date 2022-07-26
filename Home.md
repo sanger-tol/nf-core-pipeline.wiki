@@ -11,7 +11,7 @@ In this Wiki, the information is organised into 4 sections:
    * [Pipeline Configuration & Nextflow Schema](https://github.com/sanger-tol/nf-core-pipeline/wiki/6.-Pipeline-Configuration)
    * [Linting and Testing](https://github.com/sanger-tol/nf-core-pipeline/wiki/7.-Linting-and-Testing)
 3. Documenting for users and developers
-   * [Writing Documentation](https://github.com/sanger-tol/nf-core-pipeline/wiki/7.-Documentation)
+   * [Writing Documentation](https://github.com/sanger-tol/nf-core-pipeline/wiki/8.-Documentation)
    * [Tracking Changes]()
 4. [Assets and Libraries]()
 
