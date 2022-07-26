@@ -9,7 +9,7 @@ nf-core hosts weekly [bitesize talks](https://nf-co.re/events) on different nf-c
 
 ## Videos & Slides [February 2022]
 
-* [Slides 1](https://drive.google.com/file/d/1j1Z02m7y-1pFwuyEjcbp-aWrweTYa6Ot)
+### [Slides 1](https://drive.google.com/file/d/1j1Z02m7y-1pFwuyEjcbp-aWrweTYa6Ot)
 * [Day 1](https://drive.google.com/file/d/1-mINwEp0TW0ffpDmwqB3TvwV7aa_CPHu)
   * Introduction to Nextflow & workflow managers
   * Environment setup and first script
@@ -21,7 +21,7 @@ nf-core hosts weekly [bitesize talks](https://nf-co.re/events) on different nf-c
 * [Day 3](https://drive.google.com/file/d/1t5j1GIgrcAlKKixAhuaKacSw-QcJ6Z_O)
   * Nextflow Channels, Processes & Operators
 
-* [Slides 2](https://drive.google.com/file/d/1LYNgurUZCmfonM82UuDIlru016vwRsLD)
+### [Slides 2](https://drive.google.com/file/d/1LYNgurUZCmfonM82UuDIlru016vwRsLD)
 * [Day 4](https://drive.google.com/file/d/107RInigpjOu-2iwnfoyl1hVQ4qMGaQ7c)
   * DSL & Modules
   * Nextflow Configurations
