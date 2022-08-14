@@ -19,3 +19,6 @@ If they do have dependencies, there are two strategies:
 1. Prepare a Docker image for _each_ of them, that includes the required dependencies *and* the script. This is equivalent to treating each script as a separate piece of software, that you bring into your pipeline via a container (like samtools !).
 2. Prepare a _single_ Docker image that includes the dependencies of _all_ the scripts and use it in every module, and ship the scripts into the pipeline repository itself in the `bin` directory. This has the advantage of simplifying the maintenance of the pipeline as the runtime dependencies are in a single place, and the git history captures changes to the scripts and the workflows at the same time.
 
+# What version should I advertise for my (unversioned) bespoke scripts ?
+
+_In progress. Stay tuned !_
