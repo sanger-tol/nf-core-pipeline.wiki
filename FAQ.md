@@ -24,8 +24,8 @@ If they do have dependencies, there are two strategies:
 
 # What version should I report for my bespoke scripts ?
 
-Assign a version to each script independently, the simplest scheme being to start with 1.0, and incrementing it each time you change the script.
-To simplify maintenance of the script, the module, and the pipeline, we recommend to implement in each script a way of printing a short usage message and a version number. This will also help you remember what the script is for and what arguments to pass !
+Assign a version to each script independently, the simplest scheme being to start with 1.0 and incrementing it each time you change the script.
+To simplify maintenance of the script, the module, and the pipeline, we recommend implementing in each script a way of printing a short usage message and a version number. This will also help you remember what the script is for and what arguments to pass !
 
 Here is an example one-liner you can plug at the top of bash scripts
 ```bash
