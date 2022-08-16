@@ -12,13 +12,24 @@ and you'll see the actual error
 
 Nextflow's "channel" paradigm means that every step that has defined inputs and outputs (files) needs to have its own `process`, and we follow nf-core's guideline whereby each `process` is wrapped in a _module_.
 
-The main question is about the scripts' dependencies. If they don't have any, put them in the `bin/` directory at the root of the repository, and use the basic `python` (or `perl`, etc) container images in your modules.
+The first thing to do is identify the scripts that can be used in other pipelines _as-is_. Package those in [Docker containers](https://gitlab.internal.sanger.ac.uk/tol-it/software/docker-images) and put their modules in [nf-core-modules](https://github.com/sanger-tol/nf-core-modules/wiki/Getting-started).
+Other scripts will live in _local_ modules, i.e. in `modules/local/` rather than `modules/nf-core/`.
+
+Then, the next question is about the scripts' dependencies. If they don't have any, put them in the `bin/` directory at the root of the repository, and use the basic `python` (or `perl`, etc) container images in your modules.
 
 If they do have dependencies, there are two strategies:
 
 1. Prepare a Docker image for _each_ of them, that includes the required dependencies *and* the script. This is equivalent to treating each script as a separate piece of software, that you bring into your pipeline via a container (like samtools !).
 2. Prepare a _single_ Docker image that includes the dependencies of _all_ the scripts and use it in every module, and ship the scripts into the pipeline repository itself in the `bin` directory. This has the advantage of simplifying the maintenance of the pipeline as the runtime dependencies are in a single place, and the git history captures changes to the scripts and the workflows at the same time.
 
-# What version should I advertise for my (unversioned) bespoke scripts ?
+# What version should I report for my bespoke scripts ?
 
-_In progress. Stay tuned !_
+Version each script yourself, the simplest being to start with 1.0, and increment each time you change the script.
+To simplify maintenance of the script, the module, and the pipeline, we recommend to implement in each script a mode whereby they print a short usage message and a version number. This will also help you remember what the script is for, what arguments to pass !
+
+Here is an example one-liner you can plug at the top of bash scripts
+```bash
+if [ $# -eq 0 ]; then echo -e "Script to extract a sequence from a Fasta file.\nUsage: $0 <fasta_path> <seq_name>\nVersion 1.0"; exit 1; fi
+```
+
+In Python, do the same with `sys.argv`, or add a _help_ command in your `argparse` block if you already parse command-line arguments.
