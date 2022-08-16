@@ -12,7 +12,7 @@ and you'll see the actual error
 
 Nextflow's "channel" paradigm means that every step that has defined inputs and outputs (files) needs to have its own `process`, and we follow nf-core's guideline whereby each `process` is wrapped in a _module_.
 
-The first thing to do is identify the scripts that can be used in other pipelines _as-is_. Package those in [Docker containers](https://gitlab.internal.sanger.ac.uk/tol-it/software/docker-images) and put their modules in [nf-core-modules](https://github.com/sanger-tol/nf-core-modules/wiki/Getting-started).
+The first thing to do is identify the scripts that can be used in other pipelines _as-is_. Package those in [Docker containers](https://gitlab.internal.sanger.ac.uk/tol-it/software/docker-images) and share their modules via [nf-core-modules](https://github.com/sanger-tol/nf-core-modules/wiki/Getting-started) .
 Other scripts will live in _local_ modules, i.e. in `modules/local/` rather than `modules/nf-core/`.
 
 Then, the next question is about the scripts' dependencies. If they don't have any, put them in the `bin/` directory at the root of the repository, and use the basic `python` (or `perl`, etc) container images in your modules.
