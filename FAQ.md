@@ -24,12 +24,12 @@ If they do have dependencies, there are two strategies:
 
 # What version should I report for my bespoke scripts ?
 
-Version each script yourself, the simplest being to start with 1.0, and increment each time you change the script.
-To simplify maintenance of the script, the module, and the pipeline, we recommend to implement in each script a mode whereby they print a short usage message and a version number. This will also help you remember what the script is for, what arguments to pass !
+Assign a version to each script independently, the simplest scheme being to start with 1.0, and incrementing it each time you change the script.
+To simplify maintenance of the script, the module, and the pipeline, we recommend to implement in each script a way of printing a short usage message and a version number. This will also help you remember what the script is for and what arguments to pass !
 
 Here is an example one-liner you can plug at the top of bash scripts
 ```bash
 if [ $# -eq 0 ]; then echo -e "Script to extract a sequence from a Fasta file.\nUsage: $0 <fasta_path> <seq_name>\nVersion 1.0"; exit 1; fi
 ```
 
-In Python, do the same with `sys.argv`, or add a _help_ command in your `argparse` block if you already parse command-line arguments.
+In Python, you can do the same with `sys.argv` directly, or use "argparse" like in https://github.com/sanger-tol/nf-core-pipeline/blob/main/subworkflows/automate_input/bin/check_samplesheet.py#L13-L15
