@@ -29,7 +29,7 @@ To simplify maintenance of the script, the module, and the pipeline, we recommen
 
 Here is an example one-liner you can plug at the top of bash scripts
 ```bash
-if [ $# -eq 0 ]; then echo -e "Script to extract a sequence from a Fasta file.\nUsage: $0 <fasta_path> <seq_name>\nVersion 1.0"; exit 1; fi
+if [ $# -ne 2 ]; then echo -e "Script to extract a sequence from a Fasta file.\nUsage: $0 <fasta_path> <seq_name>\nVersion 1.0"; exit 1; fi
 ```
 
 In Python, you can do the same with `sys.argv` directly, or use "argparse" like in https://github.com/sanger-tol/nf-core-pipeline/blob/main/subworkflows/automate_input/bin/check_samplesheet.py#L13-L15
