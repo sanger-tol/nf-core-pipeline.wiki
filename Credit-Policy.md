@@ -1,6 +1,6 @@
 Here we outline, how to credit the work of others as it is incorporated into your pipeline. It is important and critical that we acknowledge those who support our work.
 
-## In Scripts
+## In scripts
 
 If the original concept of your script or parts of the code are borrowed, please acknowledge with a comment at the top.
 ```
@@ -9,7 +9,7 @@ or
 # This script was originally conceived by @github-username 
 ```
 
-## In README
+## In `README.md`
 
 Under `Credits` in `README.md`
 - Acknowledge those who wrote the scripts and local modules
@@ -17,7 +17,7 @@ Under `Credits` in `README.md`
 - Acknowledge the code reviewers and those who contributed through discussions
 - Acknowledge nf-core and Nextflow Slack community members for answering queries
 
-## In CITATIONS
+## In `CITATIONS.md`
 
 List all pipeline tools with links and references. 
 ```
