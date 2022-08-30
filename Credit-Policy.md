@@ -30,5 +30,6 @@ List all pipeline tools with links and references.
 
 ## Signed
 
-Please read, agree and sign the document:
+Please read, agree and sign the document.
+
 [@priyanka-surana](https://github.com/priyanka-surana)
