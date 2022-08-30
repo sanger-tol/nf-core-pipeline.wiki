@@ -32,4 +32,17 @@ Here is an example one-liner you can plug at the top of bash scripts
 if [ $# -ne 2 ]; then echo -e "Script to extract a sequence from a Fasta file.\nUsage: $0 <fasta_path> <seq_name>\nVersion 1.0"; exit 1; fi
 ```
 
-In Python, you can do the same with `sys.argv` directly, or use "argparse" like in https://github.com/sanger-tol/nf-core-pipeline/blob/bash_arguments/subworkflows/automate_input/bin/check_samplesheet.py#L17
+In Python, you can do the same with `sys.argv` directly, or use "argparse" like in [check_samplesheet.py#L18](https://github.com/sanger-tol/nf-core-pipeline/blob/main/subworkflows/automate_input/bin/check_samplesheet.py#L18)
+
+# Data flow: in channels or over files ?
+
+Channels are processed by the Nextflow manager, which executes `flatten()` and other similar functions. If you pass a lot of data through channels, the memory requirements of the manager could become unusually large. If possible, do all the data processing in subprocesses, and pass data over files.
+
+# Two processes or a UNIX pipe ?
+
+Say you want to run three tools, `A`, `B`, and `C`, in succession, and the output from one tool is the input of the next one. You could implement a single Nextflow process that runs `A | B | C` or three Nextflow processes, connected via channels. Both approaches have their pros and cons:
+
+  | Pros | Cons
+-- | -- | --
+Pipe | No intermediate files.<br/>Possibly shorter wall-time, as the three processes have the chance of running in parallel as streams. | Resource usage (CPU + memory) harder to estimate, e.g. should we sum the resource requirements of the three processes or not ?<br/>Debugging, e.g. when facing a samtools error in samtools \| ... \| samtools : which samtools raised it ?<br/>Need to get a container that has all three tools intstalled
+Nextflow channels | Independent processes, each with their own container and resource requirements.<br/>Easier to debug. | Additional files get created, potentially large.<br/>Can take longer to execute.
