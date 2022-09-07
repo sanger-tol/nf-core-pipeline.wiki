@@ -28,4 +28,3 @@ In this Wiki, the information is organised into 4 sections:
 * [Nextflow documents](https://www.nextflow.io/docs/latest) – Official documentation
 * [Nextflow training](https://github.com/sanger-tol/nf-core-pipeline/wiki/Nextflow-Training)
 * [Nextflow Tower](http://scratchy.internal.sanger.ac.uk/index.php/Nextflow_tower)
-* [Common errors and gotchas](https://midnighter.github.io/nextflow-gotchas/)
