@@ -32,4 +32,4 @@ List all pipeline tools with links and references.
 
 Please read, agree and sign the document.
 
-[@priyanka-surana](https://github.com/priyanka-surana)
+[@priyanka-surana](https://github.com/priyanka-surana), [@muffato](https://github.com/muffato)
